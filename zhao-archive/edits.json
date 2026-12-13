@@ -304,5 +304,101 @@
         "altEn": "Section drawing"
       }
     ]
+  },
+  "annn-studio": {
+    "locationEn": "Shunyi, Beijing, China",
+    "notesEn": [
+      "A former factory in Shunyi houses a ceramics workshop and exhibition space. Kilns, service rooms and the café counter occupy a compact zone between the workshop and gallery, leaving southern daylight to the work areas. Stairs reach the mezzanine living space without crossing the workshop. The original roof spans these areas, with translucent upper partitions filtering sunlight and movable lower partitions accommodating classes and exhibitions."
+    ],
+    "gallery": [
+      {
+        "file": "01-cafe-mezzanine.jpg",
+        "alt": "咖啡吧台与上方夹层 · 摄影金伟琦",
+        "altEn": "Café counter and the mezzanine above · Photo by Jin Weiqi"
+      },
+      {
+        "file": "02-exhibition-area.jpg",
+        "alt": "展陈区域与原厂房屋架 · 摄影金伟琦",
+        "altEn": "Exhibition area and the existing roof structure · Photo by Jin Weiqi"
+      },
+      {
+        "file": "03-ceramics-workshop.jpg",
+        "alt": "窗边的制陶工作台 · 摄影金伟琦",
+        "altEn": "Ceramics workbenches beside the windows · Photo by Jin Weiqi"
+      },
+      {
+        "file": "04-workshop-in-use.jpg",
+        "alt": "使用中的制陶工作坊 · 摄影金伟琦",
+        "altEn": "Ceramics workshop in use · Photo by Jin Weiqi"
+      },
+      {
+        "file": "05-mezzanine-view.jpg",
+        "alt": "从夹层看向工作区 · 摄影金伟琦",
+        "altEn": "View from the mezzanine toward the workshop · Photo by Jin Weiqi"
+      },
+      {
+        "file": "06-ground-floor-plan.jpg",
+        "alt": "一层平面 · 图纸 KAI建筑工作室",
+        "altEn": "Ground-floor plan · Drawing by Atelier KAI Architectes"
+      },
+      {
+        "file": "07-sectional-perspective.jpg",
+        "alt": "剖透视图 · 图纸 KAI建筑工作室",
+        "altEn": "Sectional perspective · Drawing by Atelier KAI Architectes"
+      },
+      {
+        "file": "08-exploded-axonometric.jpg",
+        "alt": "分层轴测图 · 图纸 KAI建筑工作室",
+        "altEn": "Exploded axonometric · Drawing by Atelier KAI Architectes"
+      }
+    ]
+  },
+  "mini-sanbao-ceramic-art-studio": {
+    "locationEn": "Hongye Garden, Yuyuan Road, Shanghai, China",
+    "notesEn": [
+      "The narrow building adjoins homes on three sides in a Shanghai lane. Existing entrance, balcony and terrace openings constrained the renovation. A new steel frame frees the interior for reception, work and rest at different levels. A short bridge crosses the atrium to connect the two sides. Polycarbonate lining diffuses borrowed light, and the bridge, stairs and openings offer views back down to the ground-floor seating area."
+    ],
+    "gallery": [
+      {
+        "file": "01-lane-facade.jpg",
+        "alt": "弄堂立面与入口",
+        "altEn": "Lane façade and entrance"
+      },
+      {
+        "file": "02-ground-floor-atrium.jpg",
+        "alt": "底层会客区与上方中庭",
+        "altEn": "Ground-floor sitting area and the atrium above"
+      },
+      {
+        "file": "03-atrium-openings.jpg",
+        "alt": "会客区与中庭上部开口",
+        "altEn": "Sitting area and openings above the atrium"
+      },
+      {
+        "file": "04-stair-and-landing.jpg",
+        "alt": "楼梯、扶手和错层平台",
+        "altEn": "Stairs, handrails and staggered landings"
+      },
+      {
+        "file": "05-site-plan.jpg",
+        "alt": "项目总平面 · 图纸灰空间建筑事务所",
+        "altEn": "Site plan · Drawing by GreySpace Architects"
+      },
+      {
+        "file": "06-floor-plans.jpg",
+        "alt": "各层平面 · 图纸灰空间建筑事务所",
+        "altEn": "Floor plans · Drawings by GreySpace Architects"
+      },
+      {
+        "file": "07-sectional-perspective.jpg",
+        "alt": "剖透视 · 图纸灰空间建筑事务所",
+        "altEn": "Sectional perspective · Drawing by GreySpace Architects"
+      },
+      {
+        "file": "08-display-assembly.jpg",
+        "alt": "可变展架拆解图 · 图纸灰空间建筑事务所",
+        "altEn": "Exploded drawing of the adjustable display · Drawing by GreySpace Architects"
+      }
+    ]
   }
 }
